@@ -1,6 +1,6 @@
 Flappy Duck and SEC uses the GitHub CLI to interact with GitHub repositories.
 
-## Installing on WSL and Linux
+## Installing on WSL and Linux (Ubuntu)
 
 Run the following commands:
 
